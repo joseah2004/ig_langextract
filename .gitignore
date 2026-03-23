@@ -1,0 +1,34 @@
+# Entorno virtual
+ig_langextract_env/
+venv/
+.venv/
+env/
+
+# Variables de entorno (¡NO subir API keys!)
+.env
+*.env
+
+# Cachés de Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+
+# Distribución / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# IDEs
+.vscode/
+.idea/
+*.iml
+
+# Logs
+*.log
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
