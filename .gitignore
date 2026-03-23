@@ -26,6 +26,9 @@ build/
 .idea/
 *.iml
 
+# Datos de prueba
+data/
+
 # Logs
 *.log
 
